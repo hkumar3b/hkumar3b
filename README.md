@@ -1,6 +1,6 @@
 
 ```bash
-hkumar3b@truboard:~$ whoami
+~$ whoami
 Himanshu Kumar — Backend Enthusiast | IIT Roorkee '25
 
 hkumar3b@truboard:~$ cat profile.yml
