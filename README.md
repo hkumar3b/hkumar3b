@@ -12,7 +12,7 @@
 - ⚡ **Previously:** Junior Full-Stack Engineer at **Relata** (Pune) — built real-time video calling, mapping pipelines, and AWS Lambda workflows
 - 🧩 **Problem Solving:** Solved **600+ DSA problems** in C++ across LeetCode & Codeforces
 - 💬 **Ask me about:** Python, Django, TypeScript, Node.js, NestJS, React, PostgreSQL, or System Design
-- 📫 **Reach me:** [LinkedIn](YOUR_LINKEDIN_URL) • [Email](mailto:YOUR_EMAIL)
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/hkumar3b/) • [Email](mailto:hkumar3b)
 
 ---
 
