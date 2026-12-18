@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm [Your Name] 👋
 
-<!--
-**hkumar3b/hkumar3b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a [Your Role, e.g., Full-Stack Developer / Student] based in [Your Location]. 
+Currently, I'm learning and building projects with **[Tech/Language]**.
 
-Here are some ideas to get you started:
+### 🛠️ Languages & Tools
+- **Languages:** Python, JavaScript, HTML/CSS
+- **Frameworks:** React, Node.js
+- **Tools:** Git, VS Code, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently Working On
+- [Project Name](https://github.com/yourusername/your-repo) — A short one-line description of what it does.
+
+### 📫 How to Reach Me
+- **Email:** your.email@example.com
+- **LinkedIn:** [Your Name](https://linkedin.com/in/yourprofile)
